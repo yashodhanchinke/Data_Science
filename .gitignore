@@ -1,0 +1,12 @@
+# Automated GitHub Sync default exclusions
+.env
+.env.*
+*.db
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
